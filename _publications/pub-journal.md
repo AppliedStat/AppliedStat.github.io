@@ -45,7 +45,8 @@ doi:[10.1504/ejie.2026.10073237](https://doi.org/10.1504/ejie.2026.10073237)
 
 2025. [Alotaibi, R.](https://orcid.org/0000-0002-9449-7489), **C. Park**, H. Rezk and A. Elshahhat (2025).
 Statistical Analysis of Progressive Interval Type-I Partially Accelerated Test and Its Inspection of Optimum Periods.
-_Rev. int. métodos numér. cálc. diseño ing_, **41**(3), 54.
+_Revista Internacional de Métodos Numéricos para Cálculo y Diseño en Ingeniería (RIMNI)_. 
+**41**(3), 1-23.
 doi:[10.23967/j.rimni.2025.10.65809](https://doi.org/10.23967/j.rimni.2025.10.65809)
 
 2025. [Chen, X.](https://www.researchgate.net/profile/Xiaopeng-Chen-12),
@@ -76,7 +77,7 @@ doi:[10.7232/iems.2024.23.3.323](https://doi.org/10.7232/iems.2024.23.3.323)
 [H. Rezk](https://orcid.org/0000-0002-7501-7232), and **C. Park** (2024).
 Parameter Estimation of Inverse Weibull Distribution Under Competing Risks 
 based on the Expectation-Maximization Algorithm. 
-_Quality and Reliability Engineering International_ **40**(7), 3795–3808.
+_Quality and Reliability Engineering International_ **40**(7), 3795-3808.
 doi:[10.1002/qre.3599](https://doi.org/10.1002/qre.3599)
 [[R Code](https://github.com/AppliedStat/R-code/blob/master/2024c/)]
 

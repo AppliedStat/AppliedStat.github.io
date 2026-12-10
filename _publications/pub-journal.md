@@ -43,7 +43,7 @@ Facility Location Decision under Data Contamination: Robustness Properties and P
 _European Journal of Industrial Engineering_ **21**(2), 169-199. 
 doi:[10.1504/ejie.2026.10073237](https://doi.org/10.1504/ejie.2026.10073237)
 
-2025. [Alotaibi, R.](https://orcid.org/0000-0002-9449-7489), **C. Park**, H. Rezk and A. Elshahhat (2025).
+2025. [Alotaibi, R.](https://orcid.org/0000-0002-9449-7489), **C. Park**, H. Rezk, and A. Elshahhat (2025).
 Statistical Analysis of Progressive Interval Type-I Partially Accelerated Test and Its Inspection of Optimum Periods.
 _Revista Internacional de Métodos Numéricos para Cálculo y Diseño en Ingeniería (RIMNI)_. 
 **41**(3), 1-23.
@@ -95,7 +95,7 @@ _Journal of Applied Statistics_ **51**(8), 1590-1608.
 doi:[10.1080/02664763.2023.2229969](https://doi.org/10.1080/02664763.2023.2229969)
 [[R Code](https://github.com/AppliedStat/R-code/blob/master/2024a/)]
 
-2024. **Park, C.** and [M. Wang](https://www.researchgate.net/profile/Min-Wang) (2024).
+2024. **Park, C.**, and [M. Wang](https://www.researchgate.net/profile/Min-Wang) (2024).
 Parameter Estimation of Birnbaum-Saunders Distribution Under Competing Risks
 Using the Quantile Variant of the Expectation-Maximization Algorithm.
 _Mathematics_  **12**(11), 1757.

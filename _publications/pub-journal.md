@@ -2,6 +2,10 @@
 title: "Peer-reviewed Journal Papers"
 collection: full_list
 ---
++ <small>[Books and Book Chapters](/publications/pub-book)</small>
++ <small>[Conference Papers and Manuscripts](/publications/pub-conf)</small>
++ <small>[Patents](/publications/pub-patent)</small>
+
 2027. [Dey, S.](https://www.researchgate.net/profile/Sanku_Dey), M. Saha, and **C. Park** (2027).
 Investigation of confidence intervals of the PCI _S_'<sub>pk</sub> 
 using bootstrap technique and ROC curves.

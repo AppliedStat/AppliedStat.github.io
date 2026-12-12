@@ -2,6 +2,10 @@
 title: "Books and Book Chapters"
 collection: books 
 ---
++ <small>[Peer-reviewed Journal Papers](/publications/pub-journal)</small>
++ <small>[Conference Papers and Manuscripts](/publications/pub-conf)</small>
++ <small>[Patents](/publications/pub-patent)</small>
+
 1. **Park, C.** and [M. Wang](https://business.utsa.edu/faculty/min-wang-ph-d/) (2027+).
 Robust control charts using R.  _In Preparation_
 [[R Codes](https://github.com/AppliedStat/RCC)]

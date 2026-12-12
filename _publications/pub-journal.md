@@ -2,10 +2,6 @@
 title: "Peer-reviewed Journal Papers"
 collection: full_list
 ---
-+ <small>[Books and Book Chapters](/publications/pub-book)</small>
-+ <small>[Conference Papers and Manuscripts](/publications/pub-conf)</small>
-+ <small>[Patents](/publications/pub-patent)</small>
-
 2027. [Dey, S.](https://www.researchgate.net/profile/Sanku_Dey), M. Saha, and **C. Park** (2027).
 Investigation of confidence intervals of the PCI _S_'<sub>pk</sub> 
 using bootstrap technique and ROC curves.
@@ -656,4 +652,10 @@ doi:[10.33162/JAR.2022.12.22.4.374](https://doi.org/10.33162/JAR.2022.12.22.4.37
 On the Generalized Mean Square Error and its Applications.
 _Journal of the Korean Institute of Industrial Engineers_ **44**(2), 102-113.
 doi:[10.7232/JKIIE.2018.44.2.102](https://doi.org/10.7232/JKIIE.2018.44.2.102)
+
+<BR/>
+<HR>
++ <small>[Books and Book Chapters](/publications/pub-book)</small>
++ <small>[Conference Papers and Manuscripts](/publications/pub-conf)</small>
++ <small>[Patents](/publications/pub-patent)</small>
 

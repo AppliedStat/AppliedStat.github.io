@@ -2,10 +2,6 @@
 title: "Books and Book Chapters"
 collection: books 
 ---
-+ <small>[Peer-reviewed Journal Papers](/publications/pub-journal)</small>
-+ <small>[Conference Papers and Manuscripts](/publications/pub-conf)</small>
-+ <small>[Patents](/publications/pub-patent)</small>
-
 1. **Park, C.** and [M. Wang](https://business.utsa.edu/faculty/min-wang-ph-d/) (2027+).
 Robust control charts using R.  _In Preparation_
 [[R Codes](https://github.com/AppliedStat/RCC)]
@@ -79,4 +75,11 @@ _Cross-spectral Matrix의 Eignstructure 해석 기술 개발 (1차년도)._
 1. 연구보고서 (1989).
 _Development of Acoustic Antenna Technology for Noise Source Detection._ 
 과학기술처.
+
+<BR/>
+<HR>
+
++ [Peer-reviewed Journal Papers](/publications/pub-journal)
++ [Conference Papers and Manuscripts](/publications/pub-conf)
++ [Patents](/publications/pub-patent)
 

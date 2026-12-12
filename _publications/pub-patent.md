@@ -16,9 +16,7 @@ Publication date: May 25, 2018,
 Patent office: Korea,
 Application number: 30-2018-0005862
 
-<BR/>
 <HR>
-+ <small>[Peer-reviewed Journal Papers](/publications/pub-journal)</small>
-+ <small>[Books and Book Chapters](/publications/pub-book)</small>
-+ <small>[Conference Papers and Manuscripts](/publications/pub-conf)</small>
-
++ [Peer-reviewed Journal Papers](/publications/pub-journal)
++ [Books and Book Chapters](/publications/pub-book)
++ [Conference Papers and Manuscripts](/publications/pub-conf)

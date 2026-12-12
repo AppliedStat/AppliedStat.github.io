@@ -72,10 +72,7 @@ Smooth nonparametric estimation of a quantile function under right censoring usi
 doi:[10.13140/RG.2.2.24395.67361](https://doi.org/10.13140/RG.2.2.24395.67361)
 [ [Link](https://appliedstat.github.io/files/manuscript/drafts6.pdf) ]
 
-<BR/>
 <HR>
-
-+ <small>[Peer-reviewed Journal Papers](/publications/pub-journal)</small>
-+ <small>[Books and Book Chapters](/publications/pub-book)</small>
-+ <small>[Patents](/publications/pub-patent)</small>
-
++ [Peer-reviewed Journal Papers](/publications/pub-journal)
++ [Books and Book Chapters](/publications/pub-book)
++ [Patents](/publications/pub-patent)

@@ -76,10 +76,8 @@ _Cross-spectral Matrix의 Eignstructure 해석 기술 개발 (1차년도)._
 _Development of Acoustic Antenna Technology for Noise Source Detection._ 
 과학기술처.
 
-<BR/>
 <HR>
 
 + [Peer-reviewed Journal Papers](/publications/pub-journal)
 + [Conference Papers and Manuscripts](/publications/pub-conf)
 + [Patents](/publications/pub-patent)
-

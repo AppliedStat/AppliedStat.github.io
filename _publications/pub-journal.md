@@ -653,9 +653,7 @@ On the Generalized Mean Square Error and its Applications.
 _Journal of the Korean Institute of Industrial Engineers_ **44**(2), 102-113.
 doi:[10.7232/JKIIE.2018.44.2.102](https://doi.org/10.7232/JKIIE.2018.44.2.102)
 
-<BR/>
 <HR>
-+ <small>[Books and Book Chapters](/publications/pub-book)</small>
-+ <small>[Conference Papers and Manuscripts](/publications/pub-conf)</small>
-+ <small>[Patents](/publications/pub-patent)</small>
-
++ [Books and Book Chapters](/publications/pub-book)
++ [Conference Papers and Manuscripts](/publications/pub-conf)
++ [Patents](/publications/pub-patent)

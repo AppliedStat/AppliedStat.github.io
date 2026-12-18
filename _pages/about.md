@@ -15,18 +15,18 @@ Current Position
 ======
 - Professor of [Industrial Engineering](http://ie.pusan.ac.kr) at [Pusan National University](ttp://pusan.ac.kr)
 - Vice president of [Korean Society for Quality Management (KSQM)](A href="https://www.ksqm.org) 
-- Advisor of [Daemyung-Hwasung Co. LTD](http://www.alcotex.co.kr)
 
 Fields of Interest
 ======
-- **Supply Chain Design**: Distance-based SCD, Location-driven SCD.
-- **Robustness**: De-noising, Model departure, Robust SCD.
-- **Engineering**: Cracking of materials, Cumulative damage.
-- **Applied Statistics**: Minimum distance method, Reliability, Quality control.
+- **Supply Chain Design**: Distance-based SCD, Location-driven SCD
+- **Robustness**: De-noising, Model departure, Robust SCD
+- **Engineering**: Cracking of materials, Cumulative damage
+- **Applied Statistics**: Minimum distance method, Reliability, Quality control
 
 Work Experience
 ======
 - Board of Directors of <A href="https://www.ksqm.org/">Korean Society for Quality Management</A>
+- Advisor of [Daemyung-Hwasung Co. LTD](http://www.alcotex.co.kr) (2026)
 - Academic Excellence Award for Quality Management (<A href="https://ksqm.org/homepage/custom/award09">KSQM</A>) (2025)
 - Award for Excellence in Internationalization (<A href="https://kiie.org/newsletter/20241130/newsletter_202411_0149.htm#news3">KIIE</A>) (2024)
 - PNU Award for Excellence in Research (2022)
